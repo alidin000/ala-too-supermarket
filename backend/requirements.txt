@@ -8,9 +8,9 @@ asgiref==3.13.0
     # via
     #   django
     #   django-cors-headers
-dj-database-url==3.1.2
+dj-database-url==3.2.0
     # via -r requirements.in
-django==6.1.2
+django==6.1.4
     # via
     #   -r requirements.in
     #   dj-database-url
@@ -22,11 +22,11 @@ djangorestframework==3.18.3
     # via -r requirements.in
 gunicorn==26.2.0
     # via -r requirements.in
-psycopg==3.3.6
+psycopg==3.3.11
     # via -r requirements.in
-psycopg-binary==3.3.6
+psycopg-binary==3.3.11
     # via psycopg
-python-dotenv==1.2.4
+python-dotenv==1.2.5
     # via -r requirements.in
 sqlparse==0.6.0
     # via django
